@@ -1,0 +1,12 @@
+[
+  {"id": 1, "hours_studied": 4, "attendance": 85},
+  {"id": 2, "hours_studied": 5, "attendance": null},
+  {"id": 3, "hours_studied": null, "attendance": 75},
+  {"id": 4, "hours_studied": 3, "attendance": 80},
+  {"id": 5, "hours_studied": 6, "attendance": 90},
+  {"id": 6, "hours_studied": 4, "attendance": 88},
+  {"id": 7, "hours_studied": null, "attendance": 70},
+  {"id": 8, "hours_studied": 7, "attendance": 95},
+  {"id": 9, "hours_studied": 2, "attendance": 60},
+  {"id": 10, "hours_studied": 3, "attendance": null}
+]
